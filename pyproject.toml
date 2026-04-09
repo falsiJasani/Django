@@ -1,0 +1,14 @@
+[project]
+name = "django-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=6.0.4",
+    "djangorestframework>=3.17.1",
+    "djangorestframework-simplejwt>=5.5.1",
+    "dotenv>=0.9.9",
+    "pillow>=12.2.0",
+    "psycopg2-binary>=2.9.11",
+]
